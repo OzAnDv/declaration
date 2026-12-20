@@ -33,8 +33,8 @@ document.getElementById("signature").textContent = CONFIG.signature;
 
 function startMusicAfterUserGesture() {
   const id = CONFIG.youtubeVideoId.trim();
-  if (!id || id === "CkKrcwACng") {
-    musicStatus.textContent = "♪ Añade el ID de tu canción en js/script.js";
+  if (!id || id === "") {
+    musicStatus.textContent = "";
     return;
   }
   const iframe = document.createElement("iframe");
