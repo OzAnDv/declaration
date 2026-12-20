@@ -15,8 +15,8 @@ const CONFIG = {
 
   Hoy quiero dar un paso más y preguntarte algo que nace de verdad de mi corazón.`,
   closing: "Con mucho cariño,",
-  signature: "[Yo]",
-  youtubeVideoId: "CkKrcwACng&list=RDeCkKrcwACng"
+  signature: "Osmar",
+  youtubeVideoId: "CkKrcwACng"
 };
 
 const openButton = document.getElementById("openButton");
@@ -33,7 +33,7 @@ document.getElementById("signature").textContent = CONFIG.signature;
 
 function startMusicAfterUserGesture() {
   const id = CONFIG.youtubeVideoId.trim();
-  if (!id || id === "CkKrcwACng&list=RDeCkKrcwACng") {
+  if (!id || id === "CkKrcwACng") {
     musicStatus.textContent = "♪ Añade el ID de tu canción en js/script.js";
     return;
   }
