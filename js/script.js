@@ -16,7 +16,7 @@ const CONFIG = {
   Hoy quiero dar un paso más y preguntarte algo que nace de verdad de mi corazón.`,
   closing: "Con mucho cariño,",
   signature: "[Tu nombre]",
-  youtubeVideoId: "REEMPLAZA_CON_ID_DE_YOUTUBE"
+  youtubeVideoId: "eCkKrcwACng&list=RDeCkKrcwACng&start_radio=1"
 };
 
 const openButton = document.getElementById("openButton");
