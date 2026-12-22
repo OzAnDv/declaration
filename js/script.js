@@ -5,7 +5,7 @@
   ID: abcdefghijk
 */
 const CONFIG = {
-  salutation: "Querida tú,",
+  salutation: "Querida Carmen,",
   // Reemplaza este texto por tu propia declaración.
   message: `No sé si existen las palabras exactas para explicar lo bonito que ha sido conocerte.
 
